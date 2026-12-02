@@ -21,16 +21,16 @@
 
 ## Установка
 
-Из npm (после публикации):
-
-```sh
-dsh plugin add dsh-key-balance
-```
-
-Напрямую с GitHub, без npm:
+Напрямую с GitHub (рекомендуется — не нужен npm-аккаунт и публикация в реестр):
 
 ```sh
 dsh plugin add github:LabrotWOW/dsh-key-balance
+```
+
+Если пакет позже появится в npm:
+
+```sh
+dsh plugin add dsh-key-balance
 ```
 
 Затем обновите окно DSH. Индикатор появится в композере, как только для официального провайдера настроен API-ключ DeepSeek.

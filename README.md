@@ -21,16 +21,16 @@ The chip sits in the composer control row, immediately before the **Send** butto
 
 ## Install
 
-Once published to npm:
-
-```sh
-dsh plugin add dsh-key-balance
-```
-
-Directly from GitHub without npm:
+Directly from GitHub (recommended — no npm account or registry step needed):
 
 ```sh
 dsh plugin add github:LabrotWOW/dsh-key-balance
+```
+
+If the package is published to npm later:
+
+```sh
+dsh plugin add dsh-key-balance
 ```
 
 Then refresh the DSH window. The chip appears in the composer as soon as a DeepSeek API key is configured for the official provider.
