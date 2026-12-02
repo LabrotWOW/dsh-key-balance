@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek API 余额",
+    "description": "消息输入区右侧的小型余额指示器，显示已配置 DeepSeek API 密钥的剩余额度：总额、赠送与充值余额，每分钟自动刷新，请求在应用端执行。",
+    "detail": "detail/DETAIL.zh.md"
+  }
+}

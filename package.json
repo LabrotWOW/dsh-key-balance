@@ -1,0 +1,67 @@
+﻿{
+  "name": "dsh-key-balance",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DeepSeek API account balance in the DSH message composer, fetched host-side from the official endpoint without exposing the key.",
+  "license": "MIT",
+  "author": "dsh-key-balance contributors",
+  "homepage": "https://github.com/LabrotWOW/dsh-key-balance#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LabrotWOW/dsh-key-balance.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LabrotWOW/dsh-key-balance/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "balance",
+    "api",
+    "composer"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "detail",
+    "icon.svg",
+    "assets",
+    "README.md",
+    "README.ru.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE",
+    "screenshots.json"
+  ],
+  "scripts": {
+    "test": "node --check index.js && node --check client.js && node scripts/host-test.mjs && node scripts/client-test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0",
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek API Balance",
+    "description": "A compact chip in the message composer shows the remaining funds of the configured DeepSeek API key — total, granted and topped-up amounts, refreshed once a minute and fetched host-side.",
+    "detail": "detail/DETAIL.md"
+  }
+}
