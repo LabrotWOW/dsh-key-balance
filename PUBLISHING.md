@@ -47,7 +47,7 @@ npm pack --dry-run
 
 ## Как устроена заявка в каталог
 
-Заявка — один YAML-файл `data/plugins/<owner>__<repo>.yml` в репозитории `awesome-dsh-plugin/awesome-dsh-plugin`. Для этого плагина он лежит в `market/labrotwow__dsh-key-balance.yml` и уже отправлен в PR #20601:
+Заявка — один YAML-файл `data/plugins/<owner>__<repo>.yml` в репозитории `awesome-dsh-plugin/awesome-dsh-plugin`. Для этого плагина он лежит в `market/LabrotWOW__dsh-key-balance.yml` и уже отправлен в PR #20601 (имя файла обязано совпадать с owner в URL, с учётом регистра):
 
 ```yaml
 url: https://github.com/LabrotWOW/dsh-key-balance
