@@ -49,7 +49,7 @@ plugin_manager action=set_plugin target=dsh-key-balance enabled=false
 
 ## 要求
 
-- DSH `0.2.2-rc.5` 或同属 `0.2.x` 的更新版本（见 `engines.dsh`）。
+- DSH `0.3.0-rc.1` 或同属 `0.3.x` 的更新版本（见 `engines.dsh`）。
 - 当前模型服务商必须是官方 **DeepSeek API** 路由（`deepseek-official`），基础 URL 位于 `https://api.deepseek.com`。
 - 已配置 API 密钥，通常是 DSH 凭据中的 `DEEPSEEK_API_KEY`。若服务商使用其他变量名，插件会自动跟随。
 

@@ -49,7 +49,7 @@ plugin_manager action=set_plugin target=dsh-key-balance enabled=false
 
 ## Requirements
 
-- DSH `0.2.2-rc.5` or newer within the `0.2.x` line (declared in `engines.dsh`).
+- DSH `0.3.0-rc.1` or newer within the `0.3.x` line (declared in `engines.dsh`).
 - The active model provider must be the official **DeepSeek API** route (`deepseek-official`) with its base URL on `https://api.deepseek.com`.
 - A configured API key, normally `DEEPSEEK_API_KEY` in DSH credentials. If the provider uses a different key variable, the plugin follows it automatically.
 

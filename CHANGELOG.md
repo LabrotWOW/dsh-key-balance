@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] — 2026-12-13
+
+DSH 0.3 compatibility release.
+
+### Changed
+
+- Raised `engines.dsh` from the 0.2.x line to `^0.3.0-rc.1`, matching the running DSH 0.3.0-rc.1.
+- Re-verified the plugin against DSH 0.3.0-rc.1: the `credentials`, `settings`, `connection.rpc`, `slots` and `locale` APIs used by the Host and Client halves are unchanged.
+
 ## [1.0.0] — 2026-12-02
 
 First public release as `dsh-key-balance` (formerly developed locally as `dsh-api-balance`).

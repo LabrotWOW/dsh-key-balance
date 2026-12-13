@@ -12,7 +12,7 @@
 
 ## 要求
 
-- DSH 0.2.2-rc.5 或 0.2.x 系列更新版本。
+- DSH 0.3.0-rc.1 或 0.3.x 系列更新版本。
 - 当前服务商为官方 DeepSeek API 路由（`deepseek-official`），基础 URL 位于 `https://api.deepseek.com`。
 - 已配置 API 密钥，通常为 `DEEPSEEK_API_KEY`；自定义变量名会自动跟随。
 

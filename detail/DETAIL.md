@@ -12,7 +12,7 @@ A chip on the right side of the message composer shows the remaining funds of th
 
 ## Requirements
 
-- DSH 0.2.2-rc.5 or newer in the 0.2.x line.
+- DSH 0.3.0-rc.1 or newer in the 0.3.x line.
 - The active provider is the official DeepSeek API route (`deepseek-official`) with a base URL on `https://api.deepseek.com`.
 - A configured API key, normally `DEEPSEEK_API_KEY`; a custom key variable is followed automatically.
 

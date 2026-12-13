@@ -49,7 +49,7 @@ plugin_manager action=set_plugin target=dsh-key-balance enabled=false
 
 ## Требования
 
-- DSH `0.2.2-rc.5` или новее в линейке `0.2.x` (указано в `engines.dsh`).
+- DSH `0.3.0-rc.1` или новее в линейке `0.3.x` (указано в `engines.dsh`).
 - Активный провайдер — официальный маршрут **DeepSeek API** (`deepseek-official`) с базовым URL на `https://api.deepseek.com`.
 - Настроенный API-ключ, обычно `DEEPSEEK_API_KEY` в учётных данных DSH. Если провайдер использует другую переменную, плагин подхватит её автоматически.
 
